@@ -1,4 +1,4 @@
-# mise a jour 26.12.2026
+# Mise a jour 31.12.2026
 0.0.0.0 adobe.io
 0.0.0.0 cc-api-data.adobe.io
 0.0.0.0 crs.cr.adobe.com
